@@ -1,6 +1,6 @@
 # Fishing Macro for Momo City
 
-Screen-reading fishing macro for a Roblox fishing game. It watches the screen, casts, waits for the bite icon, hooks the fish, plays the ring minigame by clicking when the bobber is inside the green arc, then optionally clicks Sell All and starts over.
+Screen-reading fishing macro for Momo City. It watches the screen, casts, waits for the bite icon, hooks the fish, plays the ring minigame by clicking when the bobber is inside the green arc, then optionally clicks Sell All and starts over.
 
 Made by asukabunny/serenity2k5.
 
