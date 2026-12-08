@@ -21,14 +21,10 @@ Suggested layout:
 
 ```
 fishing-macro/
-├── linux/
-│   ├── fish.py
-│   ├── bite.png
-│   └── ring_center.png
-└── macos/
     ├── fish.py
     ├── bite.png
     └── ring_center.png
+```
 ---
 
 # macOS tutorial
